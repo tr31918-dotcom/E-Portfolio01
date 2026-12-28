@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2e7e7"/><stop offset="1" stop-color="#d8c5c0"/></linearGradient><linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b1c30"/><stop offset="1" stop-color="#4e1421"/></linearGradient></defs>
+<rect width="600" height="760" fill="url(#bg)"/><circle cx="480" cy="120" r="130" fill="#e8b94f" opacity=".22"/><circle cx="80" cy="600" r="170" fill="#7d1425" opacity=".08"/>
+<path d="M100 760c20-180 100-270 200-270s180 90 200 270" fill="url(#shirt)"/>
+<ellipse cx="300" cy="300" rx="135" ry="165" fill="#c98f70"/>
+<path d="M166 288c-12-160 65-220 157-214 106 7 147 80 119 220-25-42-45-82-57-130-61 50-132 69-214 62z" fill="#282329"/>
+<path d="M225 328q28 20 53 0M326 328q28 20 53 0" fill="none" stroke="#55352e" stroke-width="7" stroke-linecap="round"/><path d="M276 395q25 18 50 0" fill="none" stroke="#8e4c47" stroke-width="6" stroke-linecap="round"/>
+<path d="M250 475l50 65 50-65" fill="#fff" opacity=".85"/><text x="300" y="690" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" letter-spacing="5" fill="#fff" opacity=".85">PROFILE PHOTO</text>
+</svg>
